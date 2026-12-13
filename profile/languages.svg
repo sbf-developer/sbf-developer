@@ -21,11 +21,11 @@
   <text x="230" y="30" fill="#24292f" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Languages</text>
   <g clip-path="url(#barClip)">
     <rect x="24" y="44" width="412" height="9" fill="#eef1f4"/>
-    <rect x="24" y="44" width="108" height="9" fill="#3572A5"/>
-    <rect x="132" y="44" width="91" height="9" fill="#f34b7d"/>
-    <rect x="223" y="44" width="56" height="9" fill="#3D6117"/>
-    <rect x="279" y="44" width="47" height="9" fill="#3178c6"/>
-    <rect x="326" y="44" width="35" height="9" fill="#f1e05a"/>
+    <rect x="24" y="44" width="107" height="9" fill="#3572A5"/>
+    <rect x="131" y="44" width="90" height="9" fill="#f34b7d"/>
+    <rect x="221" y="44" width="56" height="9" fill="#3D6117"/>
+    <rect x="277" y="44" width="46" height="9" fill="#3178c6"/>
+    <rect x="323" y="44" width="38" height="9" fill="#f1e05a"/>
     <rect x="361" y="44" width="21" height="9" fill="#e34c26"/>
     <rect x="382" y="44" width="21" height="9" fill="#555555"/>
     <rect x="403" y="44" width="11" height="9" fill="#563d7c"/>
@@ -52,11 +52,11 @@
   </text>
   <rect x="24" y="113" width="6" height="6" rx="1.5" fill="#f1e05a"/>
   <text x="37" y="122" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11">
-    <tspan fill="#24292f">JavaScript</tspan><tspan fill="#8b949e"> 8.4%</tspan>
+    <tspan fill="#24292f">JavaScript</tspan><tspan fill="#8b949e"> 9.3%</tspan>
   </text>
   <rect x="250" y="113" width="6" height="6" rx="1.5" fill="#e34c26"/>
   <text x="263" y="122" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11">
-    <tspan fill="#24292f">HTML</tspan><tspan fill="#8b949e"> 5.2%</tspan>
+    <tspan fill="#24292f">HTML</tspan><tspan fill="#8b949e"> 5.1%</tspan>
   </text>
   <rect x="24" y="133" width="6" height="6" rx="1.5" fill="#555555"/>
   <text x="37" y="142" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11">
@@ -64,7 +64,7 @@
   </text>
   <rect x="250" y="133" width="6" height="6" rx="1.5" fill="#563d7c"/>
   <text x="263" y="142" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11">
-    <tspan fill="#24292f">CSS</tspan><tspan fill="#8b949e"> 2.7%</tspan>
+    <tspan fill="#24292f">CSS</tspan><tspan fill="#8b949e"> 2.6%</tspan>
   </text>
   <rect x="24" y="153" width="6" height="6" rx="1.5" fill="#dea584"/>
   <text x="37" y="162" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11">
