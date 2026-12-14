@@ -1,6 +1,8 @@
 <div align="center">
 
-<br />
+<img src="./profile/hologram.gif" width="100%" alt="Rotating holograms of a butterfly, a mountain river and a ringed planet" />
+
+<br /><br />
 
 <img src="./profile/languages.svg" alt="Languages" width="460" />
 
