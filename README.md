@@ -5,6 +5,6 @@
 <img src="./profile/languages.svg" alt="Languages" width="460" />
 
 
-<img src="./profile/hologram.gif" width="100%" alt="Rotating holograms of a butterfly, a mountain river and a ringed planet" />
+<img src="./profile/hologram.gif" width="80%" alt="Holograms of a butterfly, a mountain valley and three drones flying over the river" />
 
 </div>
