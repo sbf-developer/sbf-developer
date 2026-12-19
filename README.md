@@ -5,6 +5,6 @@
 <img src="./profile/languages.svg" alt="Languages" width="460" />
 
 
-<img src="https://raw.githubusercontent.com/sbf-developer/sbf-developer/bf45af50106d31a78313c7a315050496b25f0dc5/profile/hologram.gif" width="80%" alt="Holograms of a butterfly, a mountain valley and three drones flying over the river" />
+<img src="https://raw.githubusercontent.com/sbf-developer/sbf-developer/b004c0961746b65623294b1ff9a25dee52a91402/profile/hologram.gif" width="80%" alt="Holograms of a butterfly, a mountain valley and a drone racing through a forested river canyon" />
 
 </div>
