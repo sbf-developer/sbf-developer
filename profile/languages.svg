@@ -21,9 +21,9 @@
   <text x="230" y="30" fill="#24292f" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Languages</text>
   <g clip-path="url(#barClip)">
     <rect x="24" y="44" width="412" height="9" fill="#eef1f4"/>
-    <rect x="24" y="44" width="105" height="9" fill="#3572A5"/>
-    <rect x="129" y="44" width="89" height="9" fill="#f34b7d"/>
-    <rect x="218" y="44" width="55" height="9" fill="#3D6117"/>
+    <rect x="24" y="44" width="106" height="9" fill="#3572A5"/>
+    <rect x="130" y="44" width="89" height="9" fill="#f34b7d"/>
+    <rect x="219" y="44" width="54" height="9" fill="#3D6117"/>
     <rect x="273" y="44" width="45" height="9" fill="#3178c6"/>
     <rect x="318" y="44" width="44" height="9" fill="#f1e05a"/>
     <rect x="362" y="44" width="21" height="9" fill="#e34c26"/>
