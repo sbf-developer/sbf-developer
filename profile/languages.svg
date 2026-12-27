@@ -21,11 +21,11 @@
   <text x="230" y="30" fill="#24292f" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Languages</text>
   <g clip-path="url(#barClip)">
     <rect x="24" y="44" width="412" height="9" fill="#eef1f4"/>
-    <rect x="24" y="44" width="104" height="9" fill="#3572A5"/>
-    <rect x="128" y="44" width="86" height="9" fill="#f34b7d"/>
-    <rect x="214" y="44" width="55" height="9" fill="#f1e05a"/>
-    <rect x="269" y="44" width="52" height="9" fill="#3D6117"/>
-    <rect x="321" y="44" width="44" height="9" fill="#3178c6"/>
+    <rect x="24" y="44" width="105" height="9" fill="#3572A5"/>
+    <rect x="129" y="44" width="86" height="9" fill="#f34b7d"/>
+    <rect x="215" y="44" width="55" height="9" fill="#f1e05a"/>
+    <rect x="270" y="44" width="52" height="9" fill="#3D6117"/>
+    <rect x="322" y="44" width="43" height="9" fill="#3178c6"/>
     <rect x="365" y="44" width="21" height="9" fill="#e34c26"/>
     <rect x="386" y="44" width="19" height="9" fill="#555555"/>
     <rect x="405" y="44" width="10" height="9" fill="#563d7c"/>
